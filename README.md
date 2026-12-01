@@ -18,7 +18,7 @@ A Roblox fighting game where **every player designs their own cursed technique f
 
 ## Setup
 
-1. Install [Rokit](https://github.com/rojo-rbx/rokit), then run this in the repo to get the pinned Rojo version:
+1. Install [Rokit](https://github.com/rojo-rbx/rokit), then run this in the repo to get the pinned Rojo version (7.7.1, matching the current Studio plugin):
 
    ```bash
    rokit install
